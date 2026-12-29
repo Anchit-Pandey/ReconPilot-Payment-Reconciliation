@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ReconPilot · Payments Ops</title>
+<link rel="stylesheet" href="/static/style.css">
+<script src="/static/app.js" defer></script>
+</head>
+<body>
+<header class="top"><div class="brand"><span class="brandmark">R</span><div><b>ReconPilot</b><small>PAYMENTS OPERATIONS</small></div></div><span class="safe"><span class="dot"></span> Simulation only</span></header>
+<main>
+<section class="intro"><div><p class="eyebrow">EXCEPTION MANAGEMENT / WORKSPACE</p><h1>Reconcile with confidence.</h1><p>Find payment discrepancies, inspect source evidence and review a proposed next step. No real money moves.</p></div><button id="demo" class="primary">▶ Load synthetic demo</button></section>
+<div id="message" role="alert" class="message hidden"></div>
+<section class="panel ingest"><div class="sectionhead"><div><h2>1. Import the ledger</h2><p>Four CSV exports, one consistent cutoff. Currency: INR, amounts in paise.</p></div><div class="downloads"><a href="/api/sample/orders">Orders</a><a href="/api/sample/payments">Payments</a><a href="/api/sample/refunds">Refunds</a><a href="/api/sample/settlements">Settlements</a></div></div>
+<p id="publicNotice" class="fine hidden">Public demo: bundled synthetic data only. File uploads and live external model calls are disabled to protect privacy and avoid unexpected API costs. Runs expire after two hours or a host restart. Export your audit before leaving.</p>
+<details id="importDetails"><summary>Upload your own synthetic CSVs and configure rules</summary><form id="uploadForm">
+<div class="fields">
+<label>Orders<input name="orders" type="file" accept=".csv,text/csv" required></label>
+<label>Payments<input name="payments" type="file" accept=".csv,text/csv" required></label>
+<label>Refunds<input name="refunds" type="file" accept=".csv,text/csv" required></label>
+<label>Settlements<input name="settlements" type="file" accept=".csv,text/csv" required></label>
+<label>As-of timestamp (UTC)<input name="as_of" type="text" value="2026-12-29T12:00:00Z" required></label>
+<label>Contract fee (basis points)<input name="fee_bps" type="number" min="0" max="10000" value="200" required></label>
+<label>Settlement SLA (hours)<input name="settlement_hours" type="number" min="1" max="720" value="48" required></label>
+<label>Refund SLA (hours)<input name="refund_hours" type="number" min="1" max="720" value="72" required></label>
+<label>Amount tolerance (paise)<input name="tolerance_paise" type="number" min="0" max="1000" value="1" required></label></div>
+<p class="fine">Uploads remain local to this server; the Gemini feature is available only for bundled synthetic data. Do not upload real merchant or customer information.</p><button class="primary" type="submit">Run reconciliation</button></form></details>
+</section>
+<section id="empty" class="empty"><span class="symbol">↔</span><h2>Your ledger is ready for analysis.</h2><p>Load the example to see 48 independently labeled order scenarios and associated payment, refund and settlement records.</p><button class="secondary" id="emptyDemo">Load sample data</button></section>
+<div id="workspace" class="hidden">
+<section class="stats" aria-label="Reconciliation summary" id="stats"></section>
+<section class="panel overview">
+<div class="sectionhead"><div><h2>2. Triage exceptions</h2><p id="runInfo"></p></div><div class="controls"><a class="secondary" id="export">↓ Export audit JSON</a><button id="deleteRun" class="ghost">Delete run</button></div></div>
+<div class="filterbar"><label>Severity<select id="severity"><option value="">All</option><option value="high">High</option><option value="medium">Medium</option></select></label><label>Status<select id="status"><option value="">All</option><option>OPEN</option><option>PROPOSED</option><option>APPROVED</option><option>REJECTED</option></select></label><label>Search<input id="search" placeholder="ID or exception"></label><span id="count"></span></div>
+<div class="workgrid"><div class="list" id="cases" aria-label="Exception list"></div><article id="detail" class="detail"><p>Select a discrepancy to see evidence.</p></article></div>
+</section>
+<section class="panel audit"><div class="sectionhead"><div><h2>3. Audit trail</h2><p>Every investigation and review is retained for this run.</p></div></div><div id="audit"></div></section>
+</div>
+</main>
+<footer>ReconPilot · Prototype for synthetic data only · Deterministic arithmetic + optional evidence-grounded Gemini investigation</footer>
+</body>
+</html>
