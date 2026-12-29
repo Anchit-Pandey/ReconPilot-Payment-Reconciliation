@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: reconpilot-payment-demo
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python -m uvicorn reconpilot.server:app --host 0.0.0.0 --port ${PORT:-10000}
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: RECONPILOT_PUBLIC_DEMO
+        value: "1"
+      - key: RECONPILOT_DB
+        value: /tmp/reconpilot.sqlite3
