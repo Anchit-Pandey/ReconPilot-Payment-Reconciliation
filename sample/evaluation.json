@@ -1,0 +1,13 @@
+{
+  "dataset": "bundled synthetic scenario oracle (not real merchant data)",
+  "scenario_count": 48,
+  "expected_exception_count": 39,
+  "true_positive": 39,
+  "false_positive": 0,
+  "false_negative": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "false_positives": [],
+  "false_negatives": []
+}

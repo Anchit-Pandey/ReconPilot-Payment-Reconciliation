@@ -1,0 +1,440 @@
+{
+  "as_of": "2026-12-29T12:00:00+00:00",
+  "scenarios": [
+    {
+      "index": 1,
+      "scenario": "clean",
+      "expected": []
+    },
+    {
+      "index": 2,
+      "scenario": "missing_settlement",
+      "expected": [
+        [
+          "SETTLEMENT_MISSING",
+          "PAY-002"
+        ]
+      ]
+    },
+    {
+      "index": 3,
+      "scenario": "duplicate_capture",
+      "expected": [
+        [
+          "DUPLICATE_CAPTURE",
+          "ORD-003"
+        ]
+      ]
+    },
+    {
+      "index": 4,
+      "scenario": "fee_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_FEE_MISMATCH",
+          "PAY-004"
+        ]
+      ]
+    },
+    {
+      "index": 5,
+      "scenario": "net_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_NET_MISMATCH",
+          "PAY-005"
+        ]
+      ]
+    },
+    {
+      "index": 6,
+      "scenario": "over_refund",
+      "expected": [
+        [
+          "REFUND_OVERPAYMENT",
+          "PAY-006"
+        ]
+      ]
+    },
+    {
+      "index": 7,
+      "scenario": "stale_refund",
+      "expected": [
+        [
+          "REFUND_OVERDUE",
+          "REF-007"
+        ]
+      ]
+    },
+    {
+      "index": 8,
+      "scenario": "not_due",
+      "expected": []
+    },
+    {
+      "index": 9,
+      "scenario": "partial_payment",
+      "expected": [
+        [
+          "ORDER_AMOUNT_MISMATCH",
+          "ORD-009"
+        ]
+      ]
+    },
+    {
+      "index": 10,
+      "scenario": "orphan_settlement",
+      "expected": [
+        [
+          "ORPHAN_SETTLEMENT",
+          "SET-010-X"
+        ]
+      ]
+    },
+    {
+      "index": 11,
+      "scenario": "duplicate_settlement",
+      "expected": [
+        [
+          "SETTLEMENT_DUPLICATE",
+          "PAY-011"
+        ]
+      ]
+    },
+    {
+      "index": 12,
+      "scenario": "gross_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_GROSS_MISMATCH",
+          "PAY-012"
+        ]
+      ]
+    },
+    {
+      "index": 13,
+      "scenario": "unpaid",
+      "expected": [
+        [
+          "ORDER_UNPAID",
+          "ORD-013"
+        ]
+      ]
+    },
+    {
+      "index": 14,
+      "scenario": "failed_refund",
+      "expected": [
+        [
+          "REFUND_FAILED",
+          "REF-014"
+        ]
+      ]
+    },
+    {
+      "index": 15,
+      "scenario": "orphan_refund",
+      "expected": [
+        [
+          "ORPHAN_REFUND",
+          "REF-015"
+        ]
+      ]
+    },
+    {
+      "index": 16,
+      "scenario": "clean_split",
+      "expected": []
+    },
+    {
+      "index": 17,
+      "scenario": "clean",
+      "expected": []
+    },
+    {
+      "index": 18,
+      "scenario": "missing_settlement",
+      "expected": [
+        [
+          "SETTLEMENT_MISSING",
+          "PAY-018"
+        ]
+      ]
+    },
+    {
+      "index": 19,
+      "scenario": "duplicate_capture",
+      "expected": [
+        [
+          "DUPLICATE_CAPTURE",
+          "ORD-019"
+        ]
+      ]
+    },
+    {
+      "index": 20,
+      "scenario": "fee_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_FEE_MISMATCH",
+          "PAY-020"
+        ]
+      ]
+    },
+    {
+      "index": 21,
+      "scenario": "net_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_NET_MISMATCH",
+          "PAY-021"
+        ]
+      ]
+    },
+    {
+      "index": 22,
+      "scenario": "over_refund",
+      "expected": [
+        [
+          "REFUND_OVERPAYMENT",
+          "PAY-022"
+        ]
+      ]
+    },
+    {
+      "index": 23,
+      "scenario": "stale_refund",
+      "expected": [
+        [
+          "REFUND_OVERDUE",
+          "REF-023"
+        ]
+      ]
+    },
+    {
+      "index": 24,
+      "scenario": "not_due",
+      "expected": []
+    },
+    {
+      "index": 25,
+      "scenario": "partial_payment",
+      "expected": [
+        [
+          "ORDER_AMOUNT_MISMATCH",
+          "ORD-025"
+        ]
+      ]
+    },
+    {
+      "index": 26,
+      "scenario": "orphan_settlement",
+      "expected": [
+        [
+          "ORPHAN_SETTLEMENT",
+          "SET-026-X"
+        ]
+      ]
+    },
+    {
+      "index": 27,
+      "scenario": "duplicate_settlement",
+      "expected": [
+        [
+          "SETTLEMENT_DUPLICATE",
+          "PAY-027"
+        ]
+      ]
+    },
+    {
+      "index": 28,
+      "scenario": "gross_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_GROSS_MISMATCH",
+          "PAY-028"
+        ]
+      ]
+    },
+    {
+      "index": 29,
+      "scenario": "unpaid",
+      "expected": [
+        [
+          "ORDER_UNPAID",
+          "ORD-029"
+        ]
+      ]
+    },
+    {
+      "index": 30,
+      "scenario": "failed_refund",
+      "expected": [
+        [
+          "REFUND_FAILED",
+          "REF-030"
+        ]
+      ]
+    },
+    {
+      "index": 31,
+      "scenario": "orphan_refund",
+      "expected": [
+        [
+          "ORPHAN_REFUND",
+          "REF-031"
+        ]
+      ]
+    },
+    {
+      "index": 32,
+      "scenario": "clean_split",
+      "expected": []
+    },
+    {
+      "index": 33,
+      "scenario": "clean",
+      "expected": []
+    },
+    {
+      "index": 34,
+      "scenario": "missing_settlement",
+      "expected": [
+        [
+          "SETTLEMENT_MISSING",
+          "PAY-034"
+        ]
+      ]
+    },
+    {
+      "index": 35,
+      "scenario": "duplicate_capture",
+      "expected": [
+        [
+          "DUPLICATE_CAPTURE",
+          "ORD-035"
+        ]
+      ]
+    },
+    {
+      "index": 36,
+      "scenario": "fee_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_FEE_MISMATCH",
+          "PAY-036"
+        ]
+      ]
+    },
+    {
+      "index": 37,
+      "scenario": "net_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_NET_MISMATCH",
+          "PAY-037"
+        ]
+      ]
+    },
+    {
+      "index": 38,
+      "scenario": "over_refund",
+      "expected": [
+        [
+          "REFUND_OVERPAYMENT",
+          "PAY-038"
+        ]
+      ]
+    },
+    {
+      "index": 39,
+      "scenario": "stale_refund",
+      "expected": [
+        [
+          "REFUND_OVERDUE",
+          "REF-039"
+        ]
+      ]
+    },
+    {
+      "index": 40,
+      "scenario": "not_due",
+      "expected": []
+    },
+    {
+      "index": 41,
+      "scenario": "partial_payment",
+      "expected": [
+        [
+          "ORDER_AMOUNT_MISMATCH",
+          "ORD-041"
+        ]
+      ]
+    },
+    {
+      "index": 42,
+      "scenario": "orphan_settlement",
+      "expected": [
+        [
+          "ORPHAN_SETTLEMENT",
+          "SET-042-X"
+        ]
+      ]
+    },
+    {
+      "index": 43,
+      "scenario": "duplicate_settlement",
+      "expected": [
+        [
+          "SETTLEMENT_DUPLICATE",
+          "PAY-043"
+        ]
+      ]
+    },
+    {
+      "index": 44,
+      "scenario": "gross_mismatch",
+      "expected": [
+        [
+          "SETTLEMENT_GROSS_MISMATCH",
+          "PAY-044"
+        ]
+      ]
+    },
+    {
+      "index": 45,
+      "scenario": "unpaid",
+      "expected": [
+        [
+          "ORDER_UNPAID",
+          "ORD-045"
+        ]
+      ]
+    },
+    {
+      "index": 46,
+      "scenario": "failed_refund",
+      "expected": [
+        [
+          "REFUND_FAILED",
+          "REF-046"
+        ]
+      ]
+    },
+    {
+      "index": 47,
+      "scenario": "orphan_refund",
+      "expected": [
+        [
+          "ORPHAN_REFUND",
+          "REF-047"
+        ]
+      ]
+    },
+    {
+      "index": 48,
+      "scenario": "clean_split",
+      "expected": []
+    }
+  ]
+}
